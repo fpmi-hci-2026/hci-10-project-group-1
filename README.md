@@ -5,6 +5,7 @@
 [![Отчёты](https://img.shields.io/badge/документация-/docs-22304A)](docs/)
 [![Wiki](https://img.shields.io/badge/вики-проекта-4C8C5A)](../../wiki)
 [![Pages](https://img.shields.io/badge/GitHub-Pages-E07A3F)](https://fpmi-hci-2026.github.io/hci-10-project-group-1/)
+[![E2E](https://github.com/fpmi-hci-2026/hci-10-project-group-1/actions/workflows/e2e.yml/badge.svg)](https://github.com/fpmi-hci-2026/hci-10-project-group-1/actions/workflows/e2e.yml)
 
 ---
 
@@ -73,6 +74,11 @@ cd frontend && npm ci && npm run dev
 
 Демонстрационные пользователи (пароль `marketshop`): покупатель `anastasiya@example.by`, продавец `viktor@denim.by`,
 администратор `marina@marketshop.by`.
+
+Автотесты (ЛР№9): workflow [E2E](.github/workflows/e2e.yml) собирает бэкенд из подмодуля, поднимает его через
+`docker compose` и запускает Playwright: API-тесты шлюза и UI-тесты в Chromium и Firefox. HTML-отчёт, JUnit XML,
+трассы и видео упавших тестов — в артефакте `playwright-report` каждого прогона. Как запускать тесты локально —
+в README веба, раздел «Автотесты».
 
 Документацию удобно читать последовательно — от исследования пользователей к реализации:
 
