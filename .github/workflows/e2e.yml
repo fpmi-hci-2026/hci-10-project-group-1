@@ -1,4 +1,5 @@
-# Автотесты ЛР№9: бэкенд поднимается через docker compose, затем Playwright гоняет API- и UI-тесты в Chromium и Firefox.
+# Автотесты ЛР№9: бэкенд поднимается через docker compose, затем Playwright гоняет API- и UI-тесты в Chromium и Firefox
+# и визуальную регрессию в Linux-образе Playwright.
 #
 # Workflow живёт здесь, а не в репозитории веба: репозитории приложений приватные, и токен GitHub Actions одного
 # репозитория не может прочитать другой. Подмодули клонируются токеном из секрета SUBMODULES_TOKEN —
@@ -84,6 +85,15 @@ jobs:
           E2E_API_URL: http://localhost:8180
         run: npx playwright test --project=api --project=chromium --project=firefox
 
+      # Эталоны скриншотов сняты в Linux-образе Playwright — сравнение идёт в нём же (scripts/visual.sh)
+      - name: Визуальная регрессия
+        if: ${{ !cancelled() }}
+        working-directory: frontend
+        env:
+          VISUAL_NETWORK: host
+          E2E_API_URL: http://localhost:8180
+        run: sh scripts/visual.sh --reporter=list --output=test-results-visual
+
       - name: Сводка
         if: ${{ !cancelled() }}
         working-directory: frontend
@@ -106,6 +116,7 @@ jobs:
           path: |
             frontend/playwright-report
             frontend/test-results
+            frontend/test-results-visual
           retention-days: 14
 
       - name: Журналы сервисов при падении
