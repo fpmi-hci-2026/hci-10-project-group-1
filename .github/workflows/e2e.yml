@@ -47,7 +47,9 @@ jobs:
           for pair in "backend:${{ inputs.backend_ref }}" "frontend:${{ inputs.frontend_ref }}"; do
             dir=${pair%%:*}; ref=${pair#*:}
             [ -z "$ref" ] && continue
-            git -C "$dir" fetch --depth 1 origin "$ref" && git -C "$dir" checkout --detach FETCH_HEAD
+            # без && между командами: ошибка выгрузки должна остановить прогон, а не тихо оставить main
+            git -C "$dir" fetch --depth 1 origin "$ref"
+            git -C "$dir" checkout --detach FETCH_HEAD
           done
           git submodule status
 
