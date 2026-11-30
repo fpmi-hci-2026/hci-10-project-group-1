@@ -1,0 +1,31 @@
+  ✓  3 [setup] › auth.setup.ts:10:3 › сеанс: buyer (717ms)
+  ✓  1 [setup] › auth.setup.ts:10:3 › сеанс: admin (739ms)
+  ✓  2 [setup] › auth.setup.ts:10:3 › сеанс: seller (740ms)
+  ✓  6 [chromium] › specs/a11y.spec.ts:27:3 › Доступность: гость › вход (1.7s)
+  ✓  7 [chromium] › specs/a11y.spec.ts:26:3 › Доступность: гость › поиск (1.7s)
+  ✓  4 [chromium] › specs/a11y.spec.ts:20:3 › Доступность: гость › каталог категории (2.1s)
+  ✓  8 [chromium] › specs/a11y.spec.ts:21:3 › Доступность: гость › карточка товара (2.1s)
+  ✓  5 [chromium] › specs/a11y.spec.ts:19:3 › Доступность: гость › главная (2.6s)
+  ✓  10 [chromium] › specs/a11y.spec.ts:33:3 › Доступность: покупатель › заказы (1.0s)
+  ✓  12 [chromium] › specs/a11y.spec.ts:39:3 › Доступность: продавец › новый товар (917ms)
+  ✘  9 [chromium] › specs/a11y.spec.ts:32:3 › Доступность: покупатель › корзина (пустая) (1.1s)
+  ✓  13 [chromium] › specs/a11y.spec.ts:44:3 › Доступность: модератор › очередь модерации (623ms)
+  ✓  11 [chromium] › specs/a11y.spec.ts:38:3 › Доступность: продавец › мои товары (1.2s)
+  ✓  14 [firefox] › specs/a11y.spec.ts:19:3 › Доступность: гость › главная (2.7s)
+  ✓  15 [firefox] › specs/a11y.spec.ts:20:3 › Доступность: гость › каталог категории (3.0s)
+  ✓  17 [firefox] › specs/a11y.spec.ts:26:3 › Доступность: гость › поиск (3.0s)
+  ✓  18 [firefox] › specs/a11y.spec.ts:27:3 › Доступность: гость › вход (3.8s)
+  ✓  20 [firefox] › specs/a11y.spec.ts:33:3 › Доступность: покупатель › заказы (2.7s)
+  ✓  16 [firefox] › specs/a11y.spec.ts:21:3 › Доступность: гость › карточка товара (4.9s)
+  ✘  19 [firefox] › specs/a11y.spec.ts:32:3 › Доступность: покупатель › корзина (пустая) (3.0s)
+  ✓  22 [firefox] › specs/a11y.spec.ts:39:3 › Доступность: продавец › новый товар (2.0s)
+  ✓  21 [firefox] › specs/a11y.spec.ts:38:3 › Доступность: продавец › мои товары (3.3s)
+  ✓  23 [firefox] › specs/a11y.spec.ts:44:3 › Доступность: модератор › очередь модерации (1.3s)
+    Error: page-has-heading-one (moderate): Page should contain a level-one heading
+    +   "page-has-heading-one (moderate): Page should contain a level-one heading
+    test-results/a11y-Доступность-покупатель-корзина-пустая--chromium/test-failed-1.png
+    Error: page-has-heading-one (moderate): Page should contain a level-one heading
+    +   "page-has-heading-one (moderate): Page should contain a level-one heading
+    test-results/a11y-Доступность-покупатель-корзина-пустая--firefox/test-failed-1.png
+  2 failed
+  21 passed (17.7s)
