@@ -15,6 +15,7 @@
 | 6 | Тестирование и оценка качества прототипа приложения | [lab6/README.md](lab6/README.md) · [PDF](ЛабРабота6_ПЧМИ.pdf) · [DOCX](ЛабРабота6_ПЧМИ.docx) | Markdown, PDF, DOCX |
 | 7 | Разработка API и серверной части приложения | [lab7/README.md](lab7/README.md) · [PDF](ЛабРабота7_ПЧМИ.pdf) · [DOCX](ЛабРабота7_ПЧМИ.docx) | Markdown, PDF, DOCX |
 | 8 | Проектирование и вёрстка мобильного и веб-приложения | [lab8/README.md](lab8/README.md) · [PDF](ЛабРабота8_ПЧМИ.pdf) · [DOCX](ЛабРабота8_ПЧМИ.docx) | Markdown, PDF, DOCX |
+| 9 | Автоматизированное тестирование веб-приложения | [lab9/README.md](lab9/README.md) · [PDF](ЛабРабота9_ПЧМИ.pdf) · [DOCX](ЛабРабота9_ПЧМИ.docx) | Markdown, PDF, DOCX |
 
 ## Содержание отчёта по ЛР№3
 
