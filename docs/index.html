@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>МаркетШоп.by — маркетплейс одежды с честными описаниями</title>
+  <meta name="description" content="Маркетплейс одежды и обуви для Беларуси: ИИ составляет описание товара из характеристик, модератор проверяет, покупатель видит реальную посадку и выбирает размер.">
+  <meta property="og:title" content="МаркетШоп.by — маркетплейс одежды с честными описаниями">
+  <meta property="og:description" content="ИИ составляет описание из характеристик товара, каждое утверждение подтверждено, модератор проверяет перед публикацией.">
+  <meta property="og:image" content="assets/img/app/product.webp">
+  <meta name="theme-color" content="#3E3228">
+  <link rel="icon" href="assets/img/icon.png">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./">МаркетШоп<span>.by</span></a>
+    <nav aria-label="Разделы страницы">
+      <a href="#how">Как это работает</a>
+      <a class="opt" href="#buyers">Покупателям</a>
+      <a class="opt" href="#sellers">Продавцам</a>
+      <a class="opt" href="#mobile">Мобильное приложение</a>
+      <a href="#quality">Качество</a>
+      <a href="presentation/">Презентация</a>
+      <a href="documentation.html">Документация</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">Маркетплейс одежды и обуви · Беларусь</span>
+        <h1>Описание товара, которому можно верить</h1>
+        <p class="lead">МаркетШоп.by составляет описание одежды из характеристик, которые указал продавец. Каждое
+          утверждение в тексте опирается на конкретную характеристику, а обещания вроде «идеально сядет» не проходят
+          проверку. Покупатель видит состав, посадку, уход и то, как вещь садится на самом деле, — по отзывам
+          других покупателей.</p>
+        <div class="actions">
+          <a class="btn btn--accent" href="https://marketshop-five.vercel.app">Открыть магазин</a>
+          <a class="btn btn--ghost" href="presentation/">Презентация проекта</a>
+        </div>
+        <p class="note">Веб-приложение работает в браузере на компьютере и телефоне, есть приложение для Android.
+          Сервер на бесплатном тарифе засыпает без посетителей: первая загрузка после паузы может занять до минуты.</p>
+      </div>
+      <div class="shots">
+        <div class="browser"><img src="assets/img/app/product.webp" width="1600" height="1000"
+          alt="Карточка товара: джинсы клёш, описание в четырёх блоках — состав, посадка, уход, размерная сетка бренда — и метка «58% покупателей: маломерит»"></div>
+        <div class="phone"><img src="assets/img/app/mobile-product.webp" width="540" height="1202"
+          alt="Та же карточка в мобильном приложении"></div>
+      </div>
+    </div>
+  </div>
+
+  <section class="alt" aria-labelledby="problem">
+    <div class="wrap">
+      <h2 id="problem">Почему одежду онлайн возвращают</h2>
+      <p class="section-lead">Описания на маркетплейсах обычно скопированы у поставщика: в них нет посадки, нет
+        реального состава, зато есть «премиальное качество». Мелким белорусским производителям некому писать тексты
+        лучше. Мы опросили 46 покупателей.</p>
+      <div class="stats">
+        <div class="stat"><b>60,9 %</b><span>получали вещь, которая не совпала с описанием</span></div>
+        <div class="stat"><b>39,1 %</b><span>называют возврат и обмен главным барьером покупки онлайн</span></div>
+        <div class="stat"><b>4,3 из 5</b><span>средняя важность достоверного описания</span></div>
+        <div class="stat"><b>82,6 %</b><span>покупают со смартфона — поэтому сначала мобильная версия</span></div>
+      </div>
+      <p class="source">Опрос команды проекта на этапе исследования, 46 респондентов.</p>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-h">
+    <div class="wrap">
+      <h2 id="how-h">Как это работает</h2>
+      <p class="section-lead">Путь товара от продавца до покупателя. Языковая модель помогает на одном шаге, а
+        решение о публикации всегда принимает человек.</p>
+      <div class="steps">
+        <div class="step">
+          <div class="step__text">
+            <div class="step__who">Продавец</div>
+            <h3>Заполняет характеристики, а не пишет текст</h3>
+            <p>Продавец указывает состав, посадку, длину, уход, размерную сетку и страну производства. Если чего-то
+              не хватает, кабинет сразу показывает, какие характеристики нужны для описания.</p>
+          </div>
+          <figure class="shot"><div class="browser"><img src="assets/img/app/seller-product.webp" width="1600" height="992" loading="lazy"
+            alt="Кабинет продавца: карточка товара, черновик описания по блокам и список характеристик, на которых основан текст"></div></figure>
+        </div>
+        <div class="step">
+          <div class="step__text">
+            <div class="step__who">Генератор описаний</div>
+            <h3>ИИ составляет черновик и проверяет каждое утверждение</h3>
+            <ul class="ticks">
+              <li>четыре блока: состав, посадка, уход, размерная сетка бренда, и короткая фраза для ленты до 90 символов;</li>
+              <li>у каждого утверждения есть источник — характеристика, из которой оно взято;</li>
+              <li>запрещённые формулировки («не линяет», «идеально», «премиальный») блокируют отправку;</li>
+              <li>генератор оценивает свою уверенность. Без доступа к языковой модели описание собирается по шаблону,
+                и магазин продолжает работать.</li>
+            </ul>
+          </div>
+          <figure class="shot"><div class="browser"><img src="assets/img/app/rules.webp" width="1600" height="1000" loading="lazy"
+            alt="Правила проверки описаний: список запрещённых формулировок с пояснениями для продавца"></div></figure>
+        </div>
+        <div class="step">
+          <div class="step__text">
+            <div class="step__who">Модератор</div>
+            <h3>Проверяет сначала самые сомнительные тексты</h3>
+            <p>Очередь отсортирована по уверенности генератора. На одном экране модератор видит описание, фото и
+              утверждения с источниками. Он одобряет карточку или возвращает её продавцу с готовым комментарием.
+              Рейтинг качества показывает продавцов с повторными нарушениями.</p>
+          </div>
+          <figure class="shot"><div class="browser"><img src="assets/img/app/moderation-task.webp" width="1600" height="1000" loading="lazy"
+            alt="Задача модерации: описание джинсов-палаццо и справа список утверждений с характеристиками-источниками"></div></figure>
+        </div>
+        <div class="step">
+          <div class="step__text">
+            <div class="step__who">Покупатель</div>
+            <h3>Видит, как вещь сидит, и выбирает размер</h3>
+            <p>В карточке — проверенное описание и метка посадки по отзывам: «58% покупателей: маломерит».
+              Размер можно подобрать по своим меркам прямо в карточке, а помощник в чате подберёт вещь по запросу
+              обычными словами.</p>
+          </div>
+          <figure class="shot"><div class="browser"><img src="assets/img/app/assistant.webp" width="1600" height="1000" loading="lazy"
+            alt="Каталог «Женское» с открытым чатом помощника: на запрос «Платье до 150 рублей» он предлагает подходящие платья"></div></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="buyers" aria-labelledby="buyers-h">
+    <div class="wrap">
+      <h2 id="buyers-h">Покупателям</h2>
+      <div class="grid">
+        <div class="card"><h3>Каталог и поиск</h3><p>Разделы, фильтры по размеру в наличии, цене и бренду, сортировка, поиск по-русски и отметка «Сделано в Беларуси».</p></div>
+        <div class="card"><h3>Описание без рекламы</h3><p>Состав, посадка, уход и размерная сетка бренда. Если продавец чего-то не указал, так и написано.</p></div>
+        <div class="card"><h3>Размер без примерки</h3><p>Метка «маломерит / большемерит» по отзывам и подбор размера по меркам с пояснением. Если подходящего размера сейчас нет в наличии, подбор об этом предупредит.</p></div>
+        <div class="card"><h3>Помощник</h3><p>Подбирает вещи по описанию своими словами, отвечает про заказ и возврат. Ищет только в каталоге магазина и ничего не придумывает.</p></div>
+        <div class="card"><h3>Заказ и оплата</h3><p>Самовывоз бесплатно, курьер или Белпочта. Оплата картой онлайн, через ЕРИП или при получении.</p></div>
+        <div class="card"><h3>Возврат и обмен за 14 дней</h3><p>Заявка из «Моих заказов» в несколько шагов: товар, причина, возврат денег или другой размер.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sellers" aria-labelledby="sellers-h">
+    <div class="wrap">
+      <h2 id="sellers-h">Продавцам и модераторам</h2>
+      <p class="section-lead">Небольшой бренд публикует коллекцию без копирайтера, а площадка не пропускает тексты,
+        из-за которых потом оформляют возвраты.</p>
+      <div class="pair">
+        <figure class="shot"><div class="browser"><img src="assets/img/app/moderation.webp" width="1600" height="1000" loading="lazy"
+          alt="Очередь модерации: три товара DENIM.BY с уровнем уверенности генератора и датой поступления"></div>
+          <figcaption>Очередь модерации: первыми идут описания, в которых меньше всего утверждений подтверждено характеристиками</figcaption></figure>
+        <figure class="shot"><div class="browser"><img src="assets/img/app/seller-analytics.webp" width="1600" height="1000" loading="lazy"
+          alt="Аналитика продавца за 30 дней: 2 заказа, 3 проданные вещи, выручка 527 рублей"></div>
+          <figcaption>Аналитика продавца: заказы, проданные вещи и выручка по товарам</figcaption></figure>
+      </div>
+      <div class="grid" style="margin-top:28px">
+        <div class="card"><h3>Черновик за секунды</h3><p>Описание собирается из характеристик. Продавец правит текст, а не пишет его с нуля.</p></div>
+        <div class="card"><h3>Массовая загрузка</h3><p>Партия товаров одним файлом. В ответ — сколько товаров создано, каким не хватает характеристик и в каких строках ошибки.</p></div>
+        <div class="card"><h3>Правила без релиза</h3><p>Модератор сам меняет обязательные характеристики и запрещённые формулировки. Новые правила действуют сразу.</p></div>
+        <div class="card"><h3>Возвраты</h3><p>Продавец рассматривает заявку, а спор передаётся администратору.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="mobile" aria-labelledby="mobile-h">
+    <div class="wrap">
+      <h2 id="mobile-h">Мобильное приложение</h2>
+      <p class="section-lead">Приложение для Android на Kotlin и Jetpack Compose. Нижняя навигация, последний
+        открытый каталог доступен без сети, помощник в отдельной вкладке. Веб-версия на телефоне тоже удобна: у неё
+        своя нижняя навигация, и её можно установить на главный экран как приложение (PWA).</p>
+      <div class="phones">
+        <figure><div class="phone"><img src="assets/img/app/mobile-home.webp" width="540" height="1202" loading="lazy" alt="Главный экран: поиск, разделы и карточки товаров"></div><figcaption>Главная</figcaption></figure>
+        <figure><div class="phone"><img src="assets/img/app/mobile-product.webp" width="540" height="1202" loading="lazy" alt="Карточка товара с выбором размера и меткой посадки"></div><figcaption>Товар</figcaption></figure>
+        <figure><div class="phone"><img src="assets/img/app/mobile-assistant.webp" width="540" height="1202" loading="lazy" alt="Помощник отвечает списком платьев до 150 рублей"></div><figcaption>Помощник</figcaption></figure>
+        <figure><div class="phone"><img src="assets/img/app/mobile-cart.webp" width="540" height="1202" loading="lazy" alt="Корзина: два товара, итог и выбор пункта выдачи"></div><figcaption>Корзина</figcaption></figure>
+        <figure><div class="phone"><img src="assets/img/app/mobile-account-orders.webp" width="540" height="1202" loading="lazy" alt="Аккаунт покупателя со списком заказов"></div><figcaption>Мои заказы</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="quality" aria-labelledby="quality-h">
+    <div class="wrap">
+      <h2 id="quality-h">Качество и доступность</h2>
+      <div class="pair">
+        <div>
+          <div class="metric"><b>WCAG 2.1 AA</b><span>10 основных страниц автоматически проверяются axe в Chromium и Firefox; работа с клавиатуры и видимый фокус проверены вручную</span></div>
+          <div class="metric"><b>94–100</b><span>Lighthouse на мобильном: производительность 94–96, доступность и рекомендации 100</span></div>
+          <div class="metric"><b>320–1920 px</b><span>без горизонтальной прокрутки в Chrome, Firefox и Safari; тёмная тема и режим уменьшения движения</span></div>
+          <div class="metric"><b>218 мс</b><span>95 % ответов каталога при 10 одновременных покупателях, ошибок 0 (нагрузочный тест k6)</span></div>
+        </div>
+        <div>
+          <div class="metric"><b>197</b><span>автотестов: 131 модульный, 18 API, 41 сценарий интерфейса в двух браузерах, 7 визуальных снимков</span></div>
+          <div class="metric"><b>6</b><span>дефектов найдено автотестами и исправлено; на каждый есть регрессионный тест</span></div>
+          <div class="metric"><b>60 %+</b><span>покрытие кода бизнес-правил модульными тестами (JaCoCo, Vitest); на сервере порог проверяет CI</span></div>
+          <div class="metric"><b>CI</b><span>каждое изменение проходит статический анализ и все тесты на настоящем бэкенде, собранном в Docker</span></div>
+        </div>
+      </div>
+      <figure class="shot" style="margin-top:32px"><div class="browser"><img src="assets/img/app/home-dark.webp" width="1600" height="1000" loading="lazy"
+        alt="Главная страница магазина в тёмной теме"></div>
+        <figcaption>Тёмная тема включается по настройке системы: 58,7 % опрошенных покупают вечером</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="tech-h">
+    <div class="wrap">
+      <h2 id="tech-h">Как устроено</h2>
+      <div class="grid">
+        <div class="card"><h3>Сервер</h3><p>13 сервисов: каталог, заказы, описания, модерация, размеры, возвраты, отзывы, уведомления, вход, шлюз и три сервиса на Python для ИИ. Каждый со своей схемой PostgreSQL.</p>
+          <div class="stack"><span>Kotlin</span><span>Spring Boot</span><span>PostgreSQL</span><span>Redis</span><span>Python</span></div></div>
+        <div class="card"><h3>Языковая модель</h3><p>Генерация описаний и помощник работают на бесплатной модели через API Groq. Во внешний сервис уходят только характеристики товара и вопрос, без персональных данных. Без модели работает запасной режим.</p>
+          <div class="stack"><span>Groq</span><span>шаблонный режим</span><span>MCP-сервер</span></div></div>
+        <div class="card"><h3>Клиенты</h3><p>Веб-приложение с кабинетами продавца и модератора и мобильное приложение для покупателя. Оба работают с одним API, документация API — в Swagger UI.</p>
+          <div class="stack"><span>React</span><span>TypeScript</span><span>PWA</span><span>Jetpack Compose</span></div></div>
+        <div class="card"><h3>Развёртывание</h3><p>Веб — на Vercel, сервисы — на Render, база — Neon PostgreSQL. Всё на бесплатных тарифах, тесты в CI запускаются на GitHub Actions.</p>
+          <div class="stack"><span>Docker</span><span>Vercel</span><span>Render</span><span>GitHub Actions</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="try-h">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="try-h">Попробуйте сами</h2>
+        <p>Откройте магазин, найдите вещь и посмотрите на её посадку. Войти покупателем, продавцом или модератором
+          можно под демо-учётками — они перечислены в README репозитория.</p>
+        <div class="actions" style="justify-content:center">
+          <a class="btn btn--accent" href="https://marketshop-five.vercel.app">Открыть магазин</a>
+          <a class="btn btn--ghost" href="https://github.com/fpmi-hci-2026/hci-10-project-group-1#readme">Демо-учётки и запуск</a>
+          <a class="btn btn--ghost" href="https://marketshop-gateway.onrender.com/swagger-ui.html">API в Swagger UI</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="team-h">
+    <div class="wrap">
+      <h2 id="team-h">Команда</h2>
+      <p class="section-lead">Учебный проект по курсу «Проектирование человеко-машинных интерфейсов», БГУ ФПМИ, группа 10, 2026.</p>
+      <div class="team">
+        <div class="card"><b>Степук Анастасия</b><p>Тимлид. Веб-приложение, дизайн, CI и автотесты, развёртывание</p></div>
+        <div class="card"><b>Харченко Анастасия</b><p>Архитектура и сервер: сервисы, ИИ-генерация, MCP-сервер, API-тесты</p></div>
+        <div class="card"><b>Шепко Варвара</b><p>Проектирование взаимодействия, мобильное приложение, доступность и визуальные тесты</p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="bottom">
+  <div class="wrap">
+    <span>МаркетШоп.by · БГУ ФПМИ, 2026</span>
+    <nav aria-label="Ссылки">
+      <a href="presentation/">Презентация</a>
+      <a href="documentation.html">Документация и отчёты</a>
+      <a href="api.html">API</a>
+      <a href="https://github.com/fpmi-hci-2026/hci-10-project-group-1">GitHub</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>
