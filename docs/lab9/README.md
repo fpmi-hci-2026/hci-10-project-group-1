@@ -54,7 +54,7 @@
 | Конвейер CI | `.github/workflows/e2e.yml` основного репозитория, статус — бейдж в README |
 | Успешный прогон CI | https://github.com/fpmi-hci-2026/hci-10-project-group-1/actions/runs/46292979322 |
 | Упавший прогон CI | https://github.com/fpmi-hci-2026/hci-10-project-group-1/actions/runs/46361908281 |
-| HTML-отчёт Playwright | артефакт `playwright-report` в каждом прогоне CI |
+| HTML-отчёт Playwright | артефакт `playwright-report` в каждом прогоне CI (хранится 14 дней); отчёты двух прогонов выше сохранены в `docs/lab9/ci-reports/` и на сайте: https://fpmi-hci-2026.github.io/hci-10-project-group-1/lab9/ci-reports/ |
 
 ## 1 Распределение задач
 
@@ -322,12 +322,12 @@ API-тесты используют встроенный `request` Playwright с
 Статус последнего прогона показан бейджем в README основного репозитория.
 
 **Успешный прогон** на `main`: https://github.com/fpmi-hci-2026/hci-10-project-group-1/actions/runs/46292979322.
-Результат: 103 теста и 10 визуальных, все прошли, flaky нет.
+Результат: 103 теста и 10 визуальных, все прошли, flaky нет. HTML-отчёт: `docs/lab9/ci-reports/green/`.
 
 ![Рисунок 1 — HTML-отчёт Playwright успешного прогона](img/report-green.png)
 
 **Упавший прогон:** https://github.com/fpmi-hci-2026/hci-10-project-group-1/actions/runs/46361908281. Он запущен вручную с бэкендом до исправлений ЛР № 9 (коммит `4103d92`). Упали 14 тестов из 103
-и 1 визуальный из 10:
+и 1 визуальный из 10 (HTML-отчёт: `docs/lab9/ci-reports/red/`):
 
 - API-тесты дефектов D-01, D-02, D-05;
 - API- и UI-тесты изменения и удаления товара: в старой версии этих операций нет;
